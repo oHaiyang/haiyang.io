@@ -1,17 +1,4 @@
 payload:
-  - DOMAIN-SUFFIX,anthropic.com
-  - DOMAIN-SUFFIX,google.com
-  - DOMAIN-SUFFIX,google.dev
-  - DOMAIN-SUFFIX,google.org
-  - DOMAIN-SUFFIX,deepmind.google
-  - DOMAIN-SUFFIX,gstatic.com
-  - DOMAIN-SUFFIX,google-analytics.com
-  - DOMAIN-SUFFIX,googletagmanager.com
-  - DOMAIN-SUFFIX,googleusercontent.com
-  - DOMAIN-SUFFIX,usercontent.goog
-  - DOMAIN-SUFFIX,research.google
-  - DOMAIN-SUFFIX,ai.google
-  - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,cdn.usefathom.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,claude.ai
