@@ -1,0 +1,59 @@
+# 1. Antigravity / Gemini / CloudCode 核心域
+- DOMAIN,http://daily-cloudcode-pa.googleapis.com
+- DOMAIN,http://cloudcode-pa.googleapis.com
+- DOMAIN-SUFFIX,http://antigravity.google
+- DOMAIN,http://antigravity-unleash.goog
+- DOMAIN-SUFFIX,http://deepmind.com
+- DOMAIN-SUFFIX,http://google.dev
+- DOMAIN-SUFFIX,goog
+
+# 2. 最容易漏走 DIRECT 的 .cn 与安全浏览域（放 CN 规则前！）
+- DOMAIN,http://safebrowsing.googleapis.com
+- DOMAIN-SUFFIX,http://services.googleapis.cn
+- DOMAIN-SUFFIX,http://googleapis.cn
+- DOMAIN-SUFFIX,http://gstatic.cn
+- DOMAIN-SUFFIX,http://google.cn
+- DOMAIN-SUFFIX,http://google.com.hk
+
+# 3. Google 核心服务 / 账号 / Gmail / 地图 / API
+- DOMAIN-SUFFIX,http://google.com
+- DOMAIN-SUFFIX,google
+- DOMAIN-SUFFIX,http://googleapis.com
+- DOMAIN-SUFFIX,http://gstatic.com
+- DOMAIN-SUFFIX,http://googleusercontent.com
+- DOMAIN-SUFFIX,http://gmail.com
+- DOMAIN-SUFFIX,http://googlemail.com
+- DOMAIN-SUFFIX,http://youtube.com
+- DOMAIN-SUFFIX,http://youtu.be
+- DOMAIN-SUFFIX,http://ytimg.com
+- DOMAIN-SUFFIX,http://ggpht.com
+- DOMAIN-SUFFIX,http://googlevideo.com
+
+# 4. 配套基础设施 / 验证 / 下载 / 统计 / Android / Chrome
+- DOMAIN-SUFFIX,http://gvt1.com
+- DOMAIN-SUFFIX,http://gvt2.com
+- DOMAIN-SUFFIX,http://gvt3.com
+- DOMAIN-SUFFIX,http://1e100.net
+- DOMAIN-SUFFIX,http://g.co
+- DOMAIN-SUFFIX,http://goo.gl
+- DOMAIN-SUFFIX,http://withgoogle.com
+- DOMAIN-SUFFIX,http://recaptcha.net
+- DOMAIN-SUFFIX,http://android.com
+- DOMAIN-SUFFIX,http://chrome.com
+- DOMAIN-SUFFIX,http://chromium.org
+- DOMAIN-SUFFIX,http://appspot.com
+- DOMAIN-SUFFIX,http://firebaseio.com
+- DOMAIN-SUFFIX,http://firebaseapp.com
+- DOMAIN-SUFFIX,http://crashlytics.com
+- DOMAIN-SUFFIX,http://google-analytics.com
+- DOMAIN-SUFFIX,http://googletagmanager.com
+- DOMAIN-SUFFIX,http://googletagservices.com
+- DOMAIN-SUFFIX,http://googlesyndication.com
+- DOMAIN-SUFFIX,http://googleadservices.com
+- DOMAIN-SUFFIX,http://doubleclick.net
+- DOMAIN-SUFFIX,http://app-measurement.com
+- DOMAIN-SUFFIX,http://blogger.com
+- DOMAIN-SUFFIX,http://blogspot.com
+- DOMAIN-SUFFIX,http://web.dev
+- DOMAIN-KEYWORD,google
+- DOMAIN-KEYWORD,gmail
